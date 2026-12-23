@@ -1,85 +1,58 @@
-<!-- Banner principal -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=ffff">
-
-<div align="center">
-  <img src="gato_header.jfif" width="100%" alt="banner"/>
-</div>
-
-<!-- Titulo -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=UnifrakturMaguntia&size=30&pause=2000&color=FFFFFF&center=true&vCenter=true&width=600&height=70&lines=N%C3%A3o+importa+o+qu%C3%A3o+genial+voc%C3%AA+seja...;...voc%C3%AA+n%C3%A3o+pode+mudar+o+mundo+sozinho." alt="Typing SVG" />
-</p>
-<br/>
-
----
-
-**Desenvolvedora Front-End/ Media Designer**
-
-> *Atualmente, estou aprofundando meus estudos em **Python**, **SQL** e **JavaScript**.*
-
-Tenho experiência com **HTML5**, **CSS3**, **JavaScript**, **Git** e **Python**.
-
-<img align="right" width="240px" src="gatogif.gif" alt="character"/>
-
-<br clear="right"/>
-
-ⓘ  Origin — Brazil 
-
----
-
-## Linguagens e Apps
-
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-111?style=for-the-badge&logo=python&logoColor=)
-![JavaScript](https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript&logoColor=)
-![TypeScript](https://img.shields.io/badge/TypeScript-111?style=for-the-badge&logo=typescript&logoColor=)
-![SQL](https://img.shields.io/badge/SQL-111?style=for-the-badge&logo=postgresql&logoColor=)
-![HTML5](https://img.shields.io/badge/HTML5-111?style=for-the-badge&logo=html5&logoColor=c9a84c)
-![Git](https://img.shields.io/badge/Git-111?style=for-the-badge&logo=git&logoColor=)
-![GitHub](https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github&logoColor=fff)
-![CSS3](https://img.shields.io/badge/CSS3-111?style=for-the-badge&logo=css&logoColor=pink)
+<img width="100%" src="renda.png" alt="Renda"/>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Cinzel&size=46&duration=3500&repeat=false&color=FFFFFF&center=true&vCenter=true&width=700&height=90&lines=Emilly+Quessada">
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=46&duration=3500&repeat=false&color=000000&center=true&vCenter=true&width=700&height=90&lines=Emilly+Quessada" alt="Emilly Quessada"/>
+</picture>
 
+**Desenvolvedora Full-Stack & Designer Gráfica**
+
+<sub>✦ Brasil ✦ Aberta a oportunidades CLT, PJ ou freelance ✦</sub>
+<br><br>
 </div>
 
 ---
 
-## Estatísticas
+### ☾ • Sobre mim
 
-<div align="center">
+Atualmente, estou focada em desenvolver minhas habilidades como Desenvolvedora Full-Stack, aprendendo e explorando tanto o desenvolvimento Front-End quanto o Back-End.
 
-<img src="https://streak-stats.demolab.com?user=emmy-qssd&theme=dark&ring=FFB6C1&fire=fff&currStreakLabel=fff&background=0d0d0d&border=2a2a2a&stroke=2a2a2a&dates=888888&sideLabels=fff" alt="streak"/>
+Gosto de aprender coisas novas, enfrentar desafios e criar projetos que me permitam evoluir cada vez mais como profissional.
 
-<br/><br/>
-
-
----
-##
-
-<img width="100%" src="detalhes.jfif"/>
-
-</div>
-
----
-
-## 💻 Gráfico de Contribuição
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=emmy-qssd&bg_color=0d0d0d&color=fff&line=FFB6C1&point=ffffff&area=true&area_color=1a1200&hide_border=false&border_color=000&title_color=fff)](https://github.com/ladymnria)
-
-</div>
-
----
+Além da programação, também tenho interesse por design gráfico e UI/UX, áreas que fazem parte da minha forma de pensar e criar.
 
 ---
 
 <div align="center">
 
-<!-- Alguma mensagem aleatória para dar mais composição -->
-*♰ "A paz jamais será conquistada através da violência." ♰*
+### ✦ Grimório de ferramentas ✦
 
+![HTML5](https://img.shields.io/badge/HTML5-000?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-000?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-000?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-000?style=for-the-badge&logo=react&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-000?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+![Python](https://img.shields.io/badge/Python-000?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-000?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)
+<br>
+
+### ✦ Redes de Comunicação ✦
+
+<!-- Troque os três links abaixo pelos seus -->
+[![Portfólio](https://img.shields.io/badge/Portfólio-fff?style=for-the-badge)](https://emmy-qssd.github.io/Portfolio-Emilly/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-fff?style=for-the-badge)](https://www.linkedin.com/in/emilly-quessada-922b1937a/)
+[![E-mail](https://img.shields.io/badge/E--mail-fff?style=for-the-badge)](mailto:emillyqssd.dev@gmail.com)
+<br>
+<img width="100%" src="gatogif.gif" alt="gato"/>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=ffff&section=footer">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=120&color=ffffff&section=footer">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=000000&section=footer" alt=""/>
+</picture>
